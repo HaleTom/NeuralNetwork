@@ -2,7 +2,7 @@
 # https://github.com/Damnever/pigar
 
 # neuron.py: 1
-numpy == 1.13.3
+numpy == 1.22.0
 
 # test_neuron.py: 1
-pytest == 3.2.3
+pytest == 9.0.3
